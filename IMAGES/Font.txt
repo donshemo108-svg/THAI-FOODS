@@ -1,0 +1,9 @@
+* Put this link in html code in the head >> <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+
+* Put this in CSS code >>
+body{
+    font-family: "Bebas Neue", sans-serif;
+}

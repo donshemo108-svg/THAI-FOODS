@@ -1,0 +1,233 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Bebas Neue", sans-serif;
+}
+.CLEAR-FIX{
+    clear: both;
+}
+.NAVBAR{
+    background-color: rgba(255, 255, 255);
+    position: fixed;
+    top:0;
+    left:0;
+    right: 0;
+    z-index: 99999;
+    padding: 10px;
+}
+.NAVBAR ul{
+    overflow: auto;
+}
+.LOGO{
+    float: left;
+}
+.MENUS{
+    float: right;
+    padding: 20px 40px;
+}
+.LOGO img{
+    width: 40%;
+    margin: 0 0 0 30px;
+}
+.LIST{
+    float: left;
+}
+.LIST ul{
+    margin: 20px 30px 0 0;
+    padding: 0;
+    list-style: none;
+}
+.NAVBAR li{
+    padding: 10px 0;
+    float: left;
+    margin-left: 20px;
+}
+.NAVBAR a{
+    color:black;
+    text-decoration: none;
+    font-size: 22px;
+    transition: all 0.5s;
+}
+.I{
+    position: relative;
+}
+.I ::after{
+    content: "";
+    background-color: black;
+    position: absolute;
+    width: 37px;
+    height: 3px;
+    top:105%;
+    left: 0px;
+}
+.NAVBAR  a:hover{
+    color: darkred;
+}
+.SECTION1 .INTRO{
+    margin: 100px 0 0 0;
+    text-align: center;
+    font-size: 30px;
+}
+.SECTION1 .INTRO h2{
+    margin: 15px 0 40px 0;
+}
+.OPTION{
+    background-color: rgb(197, 73, 27);
+    position: relative;
+    position: fixed;
+    right: 0;
+    z-index: 99999;
+    margin: 153px 0 0 0;
+    width: 63px;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+}
+.SHOP{
+    padding: 10px;
+}
+.PHOTOS{
+    padding: 10px;
+}
+.PAY{
+    padding: 10px;
+}
+.UP{
+    color: white;
+    background-color: rgb(197, 73, 27);
+    position: relative;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    z-index: 99999;
+    margin: 0 40px 40px 0;
+    width: 63px;
+    text-align: center;
+    font-size: 30px;
+    padding: 10px;
+}
+.MENU-ITEM{
+    width: 33.3%;
+    position: relative;
+    float: left;
+}
+.CLEAR-FIX{
+    clear: both;
+}
+.MENU-ITEM img{
+    width: 100%;
+}
+.CAPTION{
+    background-color: whitesmoke;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    transition: all 1s;
+}
+.CAPTION p{
+    margin: 20px 0 0 0;
+    padding: 0 0 0 23px;
+}
+.CAPTION h2{
+    margin: 245px 0 0 0;
+    width: 80%;
+    padding: 0 0 0 23px;
+}
+.CURRY button{
+    background-color: rgb(197, 73, 27);
+    position:absolute; 
+    top: 0 ;
+    left: 0;
+    z-index: 5;
+    border: 0;
+    padding: 8px 15px;
+    color: white;
+    margin: 35px 0 0 20px;
+    text-align: center;
+}
+.VIEW-MORE-POSTS button{
+    background-color: rgb(197, 73, 27);
+    border: 0;
+    padding: 15px 27px;
+    color: white;
+    margin: 45px 0 40px 600px; 
+    text-align: center;
+}
+.MENU-ITEM:hover .CAPTION{
+    transform: translateX(100);
+    background-color: rgba(0,0,0,0.4);
+    color:white;
+}
+.INFORMATION .TITEL{
+    width: 25px;
+    float: left;
+    padding: 0 0 0 50px;
+}
+.INFORMATION .TITEL h4{
+    font-size: 25px;
+}
+.INFORMATION .TITEL h2{
+    font-size: 60px;
+    padding: 15px 0 0 0;
+}
+.INFORMATION .SUBJECT{
+    width: 75%;
+    float: left;
+    padding: 60px 0 0 150px;
+    font-size: 25px;
+    color: gray;
+}
+.INFORMATION .SUBJECT p{
+    width: 90%;
+}
+.SUBJECT{
+    width: 70%;
+}
+.INFORMATION{
+    padding: 50px;
+    margin: 50px 0;
+}
+.DISH p {
+    transition: all 0.3s;
+    color: gray;
+    font-size: 19px;
+    padding: 10px 0 0 0;
+}    
+.DISH h3{
+    transition: all 0.3s;
+    font-size: 30px;
+    padding: 7px 0;
+}
+.DISH .P:hover{
+    color: darkred;
+}
+.DISH h3:hover{
+    color: darkred;
+}
+.DISH{
+    width: 25%;
+    position: relative;
+    float: left;
+    margin: 0 0 20px 0;
+}
+.CLEAR-FIX{
+    clear: both;
+}
+.DISH img{
+    width: 100%;
+    transition: all 0.7s;
+}
+.KIND{
+    padding: 0 0 0 50px;
+}
+.DISH:hover .KIND{
+    transform: translateX(0);
+}
+.DISH:hover img{
+    transform: scale(1.1);
+}
